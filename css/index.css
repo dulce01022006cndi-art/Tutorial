@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #ff4d4d, #ffffff);
+    min-height:100vh;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 40px;
+    background:#fff;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+header h1{
+    font-size:28px;
+    color:#ff2e2e;
+    font-weight:700;
+}
+
+nav a{
+    margin-left:15px;
+    padding:10px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.btn{
+    background:#ff2e2e;
+    color:#fff;
+}
+
+.btn2{
+    background:#333;
+    color:#fff;
+}
+
+.hero{
+    margin-top:100px;
+    text-align:center;
+    color:#fff;
+}
+
+.hero h2{
+    font-size:40px;
+    text-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+#loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #b80000, #ff4d4d);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: fadeOut 1s ease forwards;
+    animation-delay: 2.5s;
+}
+
+#loading-screen p {
+    color: white;
+    margin-top: 15px;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    animation: fadeIn 0.8s ease;
+}
+
+.loader {
+    width: 70px;
+    height: 70px;
+    border: 6px solid #ffffff50;
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 1.3s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

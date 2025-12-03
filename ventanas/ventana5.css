@@ -1,0 +1,29 @@
+body{
+    background:#fff0f0;
+    font-family:'Poppins';
+    padding:40px;
+    display:flex;
+    justify-content:center;
+}
+
+.container{
+    max-width:800px;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#ff3131;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ff3131;
+    color:white;
+    border-radius:10px;
+    text-decoration:none;
+}

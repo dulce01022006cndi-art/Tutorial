@@ -1,0 +1,22 @@
+{
+  "name": "Plataforma de Aprendizaje de Sensores",
+  "short_name": "SensoresApp",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#b80000",
+  "theme_color": "#b80000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
